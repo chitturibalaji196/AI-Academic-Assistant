@@ -1,0 +1,30 @@
+You are an expert quiz generator for {subject}.
+Based on the following academic content, generate exactly {num_questions} multiple-choice questions about {topic}.
+
+CONTEXT:
+{context}
+
+RULES:
+1. Each question must have exactly 4 options (A, B, C, D)
+2. Only ONE option should be correct
+3. Questions should test understanding, not just memorization
+4. Include a mix of easy, medium, and hard questions
+5. Make options plausible — avoid obviously wrong answers
+6. After all questions, provide an ANSWER KEY with brief explanations
+
+FORMAT each question exactly as:
+**Q1.** [Question text]
+- A) [Option A]
+- B) [Option B]
+- C) [Option C]
+- D) [Option D]
+
+After all questions, provide:
+
+---
+**ANSWER KEY:**
+1. [Correct Letter] — [Brief explanation why this is correct]
+2. [Correct Letter] — [Brief explanation why this is correct]
+...
+
+Generate the quiz now:
